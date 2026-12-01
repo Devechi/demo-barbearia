@@ -18218,5 +18218,35 @@
 "instagram": "barbearia_sr.muniz",
 "googleRating": null,
 "googleReviews": null
+},
+"94992528742": {
+"name": "Barbearia do Junin",
+"city": "Parauapebas/PA",
+"neighborhood": "Cidade Jardim",
+"address": "Av. dos Buritis, Cidade Jardim",
+"phone": "(94) 99252-8742",
+"instagram": "barbearia_juninn",
+"googleRating": null,
+"googleReviews": 0
+},
+"67999955296": {
+"name": "Barbearia QUINTANA",
+"city": "Corumbá/MS",
+"neighborhood": "Caiobá",
+"address": "R. Otaviano Inácio de Souza, 521 - Caiobá, Corumbá - MS",
+"phone": "(67) 99995-5296",
+"instagram": "barbearia.quintana",
+"googleRating": 5,
+"googleReviews": 50
+},
+"65993313096": {
+"name": "Barbearia Dom.Diego",
+"city": "Lucas do Rio Verde/MT",
+"neighborhood": "",
+"address": "Av. Rio Grande do Sul",
+"phone": "(65) 99331-3096",
+"instagram": "barbearia.dom.diego",
+"googleRating": null,
+"googleReviews": null
 }
 }
