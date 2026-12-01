@@ -18318,5 +18318,55 @@
 "instagram": "barberitospva02",
 "googleRating": 5,
 "googleReviews": 6
+},
+"74999778550": {
+"name": "Barbearia Ismael Barber",
+"city": "Jacobina/BA",
+"neighborhood": "Centro",
+"address": "R. Manoel Novaes, 152, Jacobina, BA",
+"phone": "(74) 99977-8550",
+"instagram": "barbeariaib",
+"googleRating": null,
+"googleReviews": null
+},
+"84992162629": {
+"name": "Barbearia Douglas Silva",
+"city": "Macaíba/RN",
+"neighborhood": "",
+"address": "R. Gov. Dinarte Mariz, 366, Macaíba, RN",
+"phone": "(84) 99216-2629",
+"instagram": "douglas_silva_barbearia",
+"googleRating": null,
+"googleReviews": null
+},
+"82996145602": {
+"name": "Barbearia Expresso Penedense",
+"city": "Penedo/AL",
+"neighborhood": "",
+"address": "Av. Wanderley, 873, Penedo, AL",
+"phone": "(82) 99614-5602",
+"instagram": "barbeariaexpressotobias",
+"googleRating": 5,
+"googleReviews": 5
+},
+"87998033303": {
+"name": "Barbearia O Mago Barbeiro",
+"city": "Arcoverde/PE",
+"neighborhood": "JK",
+"address": "R. Argentina, JK, Arcoverde, PE (próx. ao posto Fernando Agente, vizinho à policlínica)",
+"phone": "(87) 99803-3303",
+"instagram": "omagobarbeiro_",
+"googleRating": null,
+"googleReviews": null
+},
+"92992875709": {
+"name": "Sindicato Barbearia",
+"city": "Parintins/AM",
+"neighborhood": "Centro",
+"address": "Shopping Catedral - Av. Amazonas, 2280 - C-6, Parintins, AM",
+"phone": "(92) 99287-5709",
+"instagram": "sindicatobarbearia",
+"googleRating": 5,
+"googleReviews": 40
 }
 }
